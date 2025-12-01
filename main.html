@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+
+    
+    <form id="projectForm">
+        <div>
+            <label>Subject:</label><br>
+            <input type="text" id="subject" required>
+        </div>
+        <br>
+        
+        <div>
+            <label>Description:</label><br>
+            <textarea id="description" rows="3" required></textarea>
+        </div>
+        <br>
+        
+        <div>
+            <label>User Types (comma separated):</label><br>
+            <input type="text" id="userTypes" required>
+        </div>
+        <br>
+        
+        <div>
+            <label>Technology Used (comma separated):</label><br>
+            <input type="text" id="technology" required>
+        </div>
+        <br>
+        
+        <button type="submit">Save to Session Storage</button>
+    </form>
+    
+    <hr>
+    
+    <h2>Stored Projects</h2>
+    <button id="clearBtn">Clear All Projects</button>
+    
+    <div id="projectsContainer">
+        <p>No projects stored yet.</p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
